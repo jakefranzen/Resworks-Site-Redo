@@ -1,0 +1,43 @@
+# AI Email Agent Dependencies
+# Install with: pip install -r requirements.txt
+
+# ============================================
+# GOOGLE APIs - Gmail and Sheets integration
+# ============================================
+google-api-python-client==2.111.0    # Core Google API client
+google-auth-httplib2==0.2.0          # Auth transport
+google-auth-oauthlib==1.2.0          # OAuth flow for personal Gmail
+
+# ============================================
+# OLLAMA - Local AI model integration
+# ============================================
+ollama==0.4.4                        # Official Ollama Python client
+
+# ============================================
+# TELEGRAM - Review interface
+# ============================================
+python-telegram-bot==21.0            # Async Telegram bot framework
+
+# ============================================
+# SCHEDULING - Timed triggers
+# ============================================
+APScheduler==3.10.4                  # Advanced scheduler with cron support
+
+# ============================================
+# DATABASE - Feedback storage
+# ============================================
+# SQLite is built into Python - no extra package needed
+
+# ============================================
+# UTILITIES
+# ============================================
+python-dotenv==1.0.0                 # Environment variable management
+aiohttp==3.9.1                       # Async HTTP for Telegram
+pytz==2024.1                         # Timezone handling (PST scheduling)
+
+# ============================================
+# DEVELOPMENT & TESTING
+# ============================================
+pytest==7.4.4                        # Testing framework
+pytest-asyncio==0.23.3               # Async test support
+black==24.1.0                        # Code formatter
